@@ -1,0 +1,7 @@
+selenium
+requests
+PyPDF2
+keyboard
+numpy
+matplotlib
+pandas
